@@ -588,7 +588,8 @@ main {
 }
 
 
-  /* Mobile homepage order */
+/* Mobile homepage order */
+@media (max-width: 900px) {
   .hero {
     display: flex;
     flex-direction: column;
@@ -621,6 +622,7 @@ main {
   .safety-note {
     order: 6;
   }
+}
 
 /* ==========================================================================
    Symptom check
