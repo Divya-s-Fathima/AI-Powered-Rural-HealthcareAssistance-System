@@ -54,6 +54,12 @@ cd frontend && npm test
 The evaluation command prints a markdown report and exits non-zero if a safety
 threshold fails. See `docs/evaluation.md` for the methodology and latest results.
 
+## Deploy
+
+The backend deploys to Render from `render.yaml`; the frontend deploys to Vercel
+from `frontend/`. Full instructions, including CORS and database persistence, are
+in `docs/deployment.md`.
+
 ## Environment files
 
 Copy `.env.example` to `.env` inside `frontend/` and `backend/` when you need to
